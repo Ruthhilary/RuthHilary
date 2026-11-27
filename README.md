@@ -11,7 +11,7 @@
 
 | Project | Stack | Key Achievement |
 |---------|-------|-----------------|
-| [**OneUp**](https://github.com/Ruthhilary/oneup) | React, Node.js, PostgreSQL | Building a commission-free ride-membership platform for Lagos, Nigeria |
+| [**OneUp**](https://github.com/Ruthhilary/oneup) | React, Node.js, PostgreSQL | Building a commission-free ride-membership platform in Africa |
 | [**OpenLiveCaption**](https://github.com/Ruthhilary/OpenLiveCaption) | Whisper, PyQt, FFmpeg | Real-time captions in 47 languages |
 | [**AI Voice Translation Pipeline**](https://github.com/Ruthhilary/AI-Voice-Translation) | LLMs, ElevenLabs, FFmpeg | End-to-end voice translation |
 | [**TrackWise**](https://github.com/Ruthhilary/TrackWise) | React, Node.js, PostgreSQL | OCR receipt capture and analytics |
