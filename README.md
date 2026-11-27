@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Ruth Hilary
+
 
 ## Junior AI Engineer | Real-time Systems | Full-stack Builder
 
