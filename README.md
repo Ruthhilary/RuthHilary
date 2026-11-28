@@ -13,8 +13,10 @@
 | -------------------------------------------------------------------------------------------------------------- | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | [**OneUp**](https://github.com/Ruthhilary/oneup?utm_source=chatgpt.com)                                        | React, Node.js, PostgreSQL | Building a commission-free ride-membership platform in Africa                                                                 |
 | [**OpenLiveCaption**](https://github.com/Ruthhilary/OpenLiveCaption?utm_source=chatgpt.com)                    | Whisper, PyQt, FFmpeg      | Real-time captions in 47 languages                                                                                            |                                                                                             |
-| [**TrackWise**](https://github.com/Ruthhilary/TrackWise?utm_source=chatgpt.com)                                | React, Node.js, PostgreSQL | OCR receipt capture and analytics                                                                                             |
+
 | [**Project Iris**](https://github.com/SuperIntelligencedotcom/Project-Iris?utm_source=chatgpt.com)             | AI, Telemedicine           | Developing an AI-powered remote healthcare platform to improve access to medical consultations and reduce hospital congestion |
+                                                          |
+| [**TrackWise**](https://github.com/Ruthhilary/TrackWise?utm_source=chatgpt.com)                                | React, Node.js, PostgreSQL | Finance Tracker- Building......                  
 
 ---
 
