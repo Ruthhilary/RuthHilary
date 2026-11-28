@@ -13,7 +13,6 @@
 |---|---|---|
 | [**OneUp**](https://github.com/Ruthhilary/oneup) | React, Node.js, PostgreSQL | Building a commission-free ride-membership platform in Africa |
 | [**OpenLiveCaption**](https://github.com/Ruthhilary/OpenLiveCaption) | Whisper, PyQt, FFmpeg | Real-time captions in 47 languages |
-| [**AI Voice Translation Pipeline**](https://github.com/Ruthhilary/AI-Voice-Translation) | LLMs, ElevenLabs, FFmpeg | End-to-end voice translation |
 | [**Project Iris**](https://github.com/SuperIntelligencedotcom/Project-Iris) | AI, Telemedicine | Developing an AI-powered remote healthcare platform to improve access to medical consultations and reduce hospital congestion |
 | [**TrackWise**](https://github.com/Ruthhilary/TrackWise) | React, Node.js, PostgreSQL | Building a finance tracker with OCR-powered receipt capture and expense analytics |
 
