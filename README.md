@@ -9,16 +9,13 @@
 
 ### **🚀 Featured Projects**
 
-| Project                                                                                                        | Stack                      | Key Achievement                                                                                                               |
-| -------------------------------------------------------------------------------------------------------------- | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| [**OneUp**](https://github.com/Ruthhilary/oneup?utm_source=chatgpt.com)                                        | React, Node.js, PostgreSQL | Building a commission-free ride-membership platform in Africa                                                                 |
-| [**OpenLiveCaption**](https://github.com/Ruthhilary/OpenLiveCaption?utm_source=chatgpt.com)                    | Whisper, PyQt, FFmpeg      | Real-time captions in 47 languages                                                                                            |                                                                                             |
-
-| [**Project Iris**](https://github.com/SuperIntelligencedotcom/Project-Iris?utm_source=chatgpt.com)             | AI, Telemedicine           | Developing an AI-powered remote healthcare platform to improve access to medical consultations and reduce hospital congestion |
-                                                          |
-| [**TrackWise**](https://github.com/Ruthhilary/TrackWise?utm_source=chatgpt.com)                                | React, Node.js, PostgreSQL | Finance Tracker- Building......                  
-
----
+| Project | Stack | Key Achievement |
+|---|---|---|
+| [**OneUp**](https://github.com/Ruthhilary/oneup) | React, Node.js, PostgreSQL | Building a commission-free ride-membership platform in Africa |
+| [**OpenLiveCaption**](https://github.com/Ruthhilary/OpenLiveCaption) | Whisper, PyQt, FFmpeg | Real-time captions in 47 languages |
+| [**AI Voice Translation Pipeline**](https://github.com/Ruthhilary/AI-Voice-Translation) | LLMs, ElevenLabs, FFmpeg | End-to-end voice translation |
+| [**Project Iris**](https://github.com/SuperIntelligencedotcom/Project-Iris) | AI, Telemedicine | Developing an AI-powered remote healthcare platform to improve access to medical consultations and reduce hospital congestion |
+| [**TrackWise**](https://github.com/Ruthhilary/TrackWise) | React, Node.js, PostgreSQL | Building a finance tracker with OCR-powered receipt capture and expense analytics |
 
 ### 🛠️ Tech Stack
 
